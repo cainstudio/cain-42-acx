@@ -1,0 +1,2786 @@
+{
+ "schema": "cain42.acx.v1",
+ "study": "ACX",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T01:36:58Z",
+ "git_head": "36eb45a17258be191bad15d52939f4c157083487",
+ "dataset": {
+  "name": "CLADDER v1",
+  "questions": 10560,
+  "stories": 47,
+  "dev_stories": [
+   "blood_pressure",
+   "candle",
+   "cholesterol",
+   "college_salary",
+   "college_wage",
+   "elite_students",
+   "encouagement_program",
+   "forest_fire",
+   "gender_admission",
+   "gender_admission_state",
+   "gender_pay",
+   "getting_tanned",
+   "nature_vs_nurture",
+   "neg_mediation",
+   "nonsense1",
+   "nonsense3",
+   "nonsense4",
+   "nonsense5",
+   "nonsense8",
+   "orange_scurvy",
+   "penguin",
+   "price",
+   "simpson_drug",
+   "simpson_kidneystone",
+   "smoke_birthWeight",
+   "smoking_gene_cancer",
+   "tax_smoke_birthWeight",
+   "vaccine_kills"
+  ],
+  "primary_stories": [
+   "celebrity",
+   "firing_squad",
+   "getting_late",
+   "man_in_relationship",
+   "nonsense2",
+   "nonsense7",
+   "obesity_mortality",
+   "simpson_vaccine",
+   "smoking_tar_cancer"
+  ],
+  "replication_stories": [
+   "alarm",
+   "firing_employee",
+   "floor_wet",
+   "hospitalization",
+   "nonsense0",
+   "nonsense6",
+   "nonsense9",
+   "simpson_hospital",
+   "smoking_frontdoor",
+   "water_cholera"
+  ]
+ },
+ "design": {
+  "families": [
+   "original",
+   "order",
+   "percent",
+   "synonym_a",
+   "combo_a",
+   "unseen_b"
+  ],
+  "dev_families": [
+   "original",
+   "order",
+   "percent",
+   "synonym_a",
+   "combo_a"
+  ],
+  "fixed_arms": {
+   "BASE": [],
+   "PERCENT": [
+    "percent"
+   ],
+   "REORDER": [
+    "reorder"
+   ],
+   "SYNONYM": [
+    "synonym"
+   ],
+   "PCT+REORDER": [
+    "percent",
+    "reorder"
+   ],
+   "FULL": [
+    "percent",
+    "reorder",
+    "synonym"
+   ]
+  },
+  "candidate_policies": [
+   [],
+   [
+    "percent"
+   ],
+   [
+    "reorder"
+   ],
+   [
+    "synonym"
+   ],
+   [
+    "percent",
+    "reorder"
+   ],
+   [
+    "percent",
+    "synonym"
+   ],
+   [
+    "reorder",
+    "synonym"
+   ],
+   [
+    "percent",
+    "reorder",
+    "synonym"
+   ]
+  ],
+  "dev_per_family": 700,
+  "answer_use": "truth is read only inside _eval_policy scoring; normaliser receives no answer/meta fields",
+  "diagnostic_policy": "META chooses one operator set per query type on development stories; it is a second-generation acquisition policy, not second-order RSI"
+ },
+ "selection": {
+  "global": [
+   "percent",
+   "reorder",
+   "synonym"
+  ],
+  "global_table": [
+   {
+    "ops": [
+     "percent",
+     "reorder",
+     "synonym"
+    ],
+    "macro_accuracy": 0.889714,
+    "per_family": {
+     "original": 0.914286,
+     "order": 0.857143,
+     "percent": 0.914286,
+     "synonym_a": 0.914286,
+     "combo_a": 0.848571
+    }
+   },
+   {
+    "ops": [
+     "reorder",
+     "synonym"
+    ],
+    "macro_accuracy": 0.889714,
+    "per_family": {
+     "original": 0.914286,
+     "order": 0.857143,
+     "percent": 0.914286,
+     "synonym_a": 0.914286,
+     "combo_a": 0.848571
+    }
+   },
+   {
+    "ops": [
+     "percent",
+     "reorder"
+    ],
+    "macro_accuracy": 0.804857,
+    "per_family": {
+     "original": 0.914286,
+     "order": 0.857143,
+     "percent": 0.914286,
+     "synonym_a": 0.742857,
+     "combo_a": 0.595714
+    }
+   },
+   {
+    "ops": [
+     "reorder"
+    ],
+    "macro_accuracy": 0.804571,
+    "per_family": {
+     "original": 0.914286,
+     "order": 0.857143,
+     "percent": 0.905714,
+     "synonym_a": 0.742857,
+     "combo_a": 0.602857
+    }
+   },
+   {
+    "ops": [
+     "percent",
+     "synonym"
+    ],
+    "macro_accuracy": 0.798286,
+    "per_family": {
+     "original": 0.914286,
+     "order": 0.635714,
+     "percent": 0.914286,
+     "synonym_a": 0.914286,
+     "combo_a": 0.612857
+    }
+   },
+   {
+    "ops": [
+     "synonym"
+    ],
+    "macro_accuracy": 0.798286,
+    "per_family": {
+     "original": 0.914286,
+     "order": 0.635714,
+     "percent": 0.914286,
+     "synonym_a": 0.914286,
+     "combo_a": 0.612857
+    }
+   },
+   {
+    "ops": [
+     "percent"
+    ],
+    "macro_accuracy": 0.760571,
+    "per_family": {
+     "original": 0.914286,
+     "order": 0.635714,
+     "percent": 0.914286,
+     "synonym_a": 0.742857,
+     "combo_a": 0.595714
+    }
+   },
+   {
+    "ops": [],
+    "macro_accuracy": 0.698,
+    "per_family": {
+     "original": 0.914286,
+     "order": 0.635714,
+     "percent": 0.598571,
+     "synonym_a": 0.742857,
+     "combo_a": 0.598571
+    }
+   }
+  ],
+  "per_type": {
+   "ate": [
+    "reorder",
+    "synonym"
+   ],
+   "backadj": [],
+   "collider_bias": [],
+   "correlation": [
+    "reorder",
+    "synonym"
+   ],
+   "ett": [
+    "reorder",
+    "synonym"
+   ],
+   "exp_away": [],
+   "marginal": [
+    "reorder",
+    "synonym"
+   ],
+   "nde": [
+    "reorder",
+    "synonym"
+   ],
+   "nie": [
+    "reorder",
+    "synonym"
+   ]
+  },
+  "per_type_table": [
+   {
+    "query_type": "ate",
+    "ops": [
+     "reorder",
+     "synonym"
+    ],
+    "dev_accuracy": 0.894737,
+    "per_family": {
+     "original": 0.929825,
+     "order": 0.842105,
+     "percent": 0.929825,
+     "synonym_a": 0.929825,
+     "combo_a": 0.842105
+    }
+   },
+   {
+    "query_type": "backadj",
+    "ops": [],
+    "dev_accuracy": 1.0,
+    "per_family": {
+     "original": 1.0,
+     "order": 1.0,
+     "percent": 1.0,
+     "synonym_a": 1.0,
+     "combo_a": 1.0
+    }
+   },
+   {
+    "query_type": "collider_bias",
+    "ops": [],
+    "dev_accuracy": -1.0,
+    "per_family": {}
+   },
+   {
+    "query_type": "correlation",
+    "ops": [
+     "reorder",
+     "synonym"
+    ],
+    "dev_accuracy": 0.892308,
+    "per_family": {
+     "original": 0.942308,
+     "order": 0.807692,
+     "percent": 0.942308,
+     "synonym_a": 0.942308,
+     "combo_a": 0.826923
+    }
+   },
+   {
+    "query_type": "ett",
+    "ops": [
+     "reorder",
+     "synonym"
+    ],
+    "dev_accuracy": 0.8,
+    "per_family": {
+     "original": 0.762376,
+     "order": 0.881188,
+     "percent": 0.762376,
+     "synonym_a": 0.762376,
+     "combo_a": 0.831683
+    }
+   },
+   {
+    "query_type": "exp_away",
+    "ops": [],
+    "dev_accuracy": -1.0,
+    "per_family": {}
+   },
+   {
+    "query_type": "marginal",
+    "ops": [
+     "reorder",
+     "synonym"
+    ],
+    "dev_accuracy": 0.952,
+    "per_family": {
+     "original": 0.96,
+     "order": 0.944,
+     "percent": 0.96,
+     "synonym_a": 0.96,
+     "combo_a": 0.936
+    }
+   },
+   {
+    "query_type": "nde",
+    "ops": [
+     "reorder",
+     "synonym"
+    ],
+    "dev_accuracy": 0.784314,
+    "per_family": {
+     "original": 0.901961,
+     "order": 0.627451,
+     "percent": 0.901961,
+     "synonym_a": 0.901961,
+     "combo_a": 0.588235
+    }
+   },
+   {
+    "query_type": "nie",
+    "ops": [
+     "reorder",
+     "synonym"
+    ],
+    "dev_accuracy": 0.8,
+    "per_family": {
+     "original": 0.865672,
+     "order": 0.701493,
+     "percent": 0.865672,
+     "synonym_a": 0.865672,
+     "combo_a": 0.701493
+    }
+   }
+  ]
+ },
+ "salts": {
+  "primary": {
+   "commitment": "548a17d75750c76c99716c96e327d1b11e611c4008bea447a992e80d26f11f8a",
+   "revealed_after_freeze": true
+  },
+  "replication": {
+   "commitment": "bf2546e5f01ee6180eb613d87dd3515093cf65ba79a0de8d5a2d56e7ad882043",
+   "revealed_after_freeze": true
+  }
+ },
+ "model_calls": 0,
+ "api_cost_usd": 0.0,
+ "wall_seconds": 377.374,
+ "test": {
+  "primary": {
+   "BASE": {
+    "per_family": {
+     "original": 0.897059,
+     "order": 0.679902,
+     "percent": 0.622059,
+     "synonym_a": 0.70098,
+     "combo_a": 0.587745,
+     "unseen_b": 0.579412
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.836957,
+      "order": 0.528986,
+      "percent": 0.5,
+      "synonym_a": 0.836957,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 0.854167,
+      "order": 0.854167,
+      "percent": 0.854167,
+      "synonym_a": 0.854167,
+      "combo_a": 0.854167,
+      "unseen_b": 0.5
+     },
+     "correlation": {
+      "original": 0.963768,
+      "order": 0.554348,
+      "percent": 0.5,
+      "synonym_a": 0.963768,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "det-counterfactual": {
+      "original": 0.753623,
+      "order": 0.753623,
+      "percent": 0.753623,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "ett": {
+      "original": 0.793651,
+      "order": 0.539683,
+      "percent": 0.5,
+      "synonym_a": 0.527778,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.520833,
+      "percent": 0.5,
+      "synonym_a": 0.791667,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "marginal": {
+      "original": 0.984568,
+      "order": 0.746914,
+      "percent": 0.5,
+      "synonym_a": 0.487654,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "nde": {
+      "original": 0.95,
+      "order": 0.416667,
+      "percent": 0.5,
+      "synonym_a": 0.466667,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "nie": {
+      "original": 0.878205,
+      "order": 0.557692,
+      "percent": 0.5,
+      "synonym_a": 0.467949,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.975309,
+      "order": 0.648148,
+      "percent": 0.5,
+      "synonym_a": 0.712963,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "2": {
+      "original": 0.919753,
+      "order": 0.78858,
+      "percent": 0.776235,
+      "synonym_a": 0.919753,
+      "combo_a": 0.776235,
+      "unseen_b": 0.75
+     },
+     "3": {
+      "original": 0.80914,
+      "order": 0.612903,
+      "percent": 0.594086,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     }
+    }
+   },
+   "PERCENT": {
+    "per_family": {
+     "original": 0.897059,
+     "order": 0.679902,
+     "percent": 0.897059,
+     "synonym_a": 0.70098,
+     "combo_a": 0.597549,
+     "unseen_b": 0.579902
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.836957,
+      "order": 0.528986,
+      "percent": 0.836957,
+      "synonym_a": 0.836957,
+      "combo_a": 0.492754,
+      "unseen_b": 0.518116
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 0.854167,
+      "order": 0.854167,
+      "percent": 0.854167,
+      "synonym_a": 0.854167,
+      "combo_a": 0.854167,
+      "unseen_b": 0.5
+     },
+     "correlation": {
+      "original": 0.963768,
+      "order": 0.554348,
+      "percent": 0.963768,
+      "synonym_a": 0.963768,
+      "combo_a": 0.521739,
+      "unseen_b": 0.557971
+     },
+     "det-counterfactual": {
+      "original": 0.753623,
+      "order": 0.753623,
+      "percent": 0.753623,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "ett": {
+      "original": 0.793651,
+      "order": 0.539683,
+      "percent": 0.793651,
+      "synonym_a": 0.527778,
+      "combo_a": 0.59127,
+      "unseen_b": 0.507937
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.520833,
+      "percent": 0.979167,
+      "synonym_a": 0.791667,
+      "combo_a": 0.520833,
+      "unseen_b": 0.4375
+     },
+     "marginal": {
+      "original": 0.984568,
+      "order": 0.746914,
+      "percent": 0.984568,
+      "synonym_a": 0.487654,
+      "combo_a": 0.466049,
+      "unseen_b": 0.490741
+     },
+     "nde": {
+      "original": 0.95,
+      "order": 0.416667,
+      "percent": 0.95,
+      "synonym_a": 0.466667,
+      "combo_a": 0.416667,
+      "unseen_b": 0.333333
+     },
+     "nie": {
+      "original": 0.878205,
+      "order": 0.557692,
+      "percent": 0.878205,
+      "synonym_a": 0.467949,
+      "combo_a": 0.551282,
+      "unseen_b": 0.461538
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.975309,
+      "order": 0.648148,
+      "percent": 0.975309,
+      "synonym_a": 0.712963,
+      "combo_a": 0.493827,
+      "unseen_b": 0.515432
+     },
+     "2": {
+      "original": 0.919753,
+      "order": 0.78858,
+      "percent": 0.919753,
+      "synonym_a": 0.919753,
+      "combo_a": 0.773148,
+      "unseen_b": 0.757716
+     },
+     "3": {
+      "original": 0.80914,
+      "order": 0.612903,
+      "percent": 0.80914,
+      "synonym_a": 0.5,
+      "combo_a": 0.534946,
+      "unseen_b": 0.481183
+     }
+    }
+   },
+   "REORDER": {
+    "per_family": {
+     "original": 0.897059,
+     "order": 0.877451,
+     "percent": 0.888235,
+     "synonym_a": 0.70098,
+     "combo_a": 0.598529,
+     "unseen_b": 0.581863
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.873188,
+      "order": 0.826087,
+      "percent": 0.873188,
+      "synonym_a": 0.836957,
+      "combo_a": 0.492754,
+      "unseen_b": 0.518116
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 0.854167,
+      "order": 0.854167,
+      "percent": 0.854167,
+      "synonym_a": 0.854167,
+      "combo_a": 0.854167,
+      "unseen_b": 0.5
+     },
+     "correlation": {
+      "original": 0.963768,
+      "order": 0.931159,
+      "percent": 0.963768,
+      "synonym_a": 0.963768,
+      "combo_a": 0.521739,
+      "unseen_b": 0.557971
+     },
+     "det-counterfactual": {
+      "original": 0.753623,
+      "order": 0.753623,
+      "percent": 0.753623,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "ett": {
+      "original": 0.793651,
+      "order": 0.869048,
+      "percent": 0.793651,
+      "synonym_a": 0.527778,
+      "combo_a": 0.59127,
+      "unseen_b": 0.507937
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.895833,
+      "percent": 0.979167,
+      "synonym_a": 0.791667,
+      "combo_a": 0.520833,
+      "unseen_b": 0.4375
+     },
+     "marginal": {
+      "original": 0.984568,
+      "order": 0.966049,
+      "percent": 0.984568,
+      "synonym_a": 0.487654,
+      "combo_a": 0.466049,
+      "unseen_b": 0.490741
+     },
+     "nde": {
+      "original": 0.95,
+      "order": 0.616667,
+      "percent": 0.7,
+      "synonym_a": 0.466667,
+      "combo_a": 0.5,
+      "unseen_b": 0.4
+     },
+     "nie": {
+      "original": 0.814103,
+      "order": 0.769231,
+      "percent": 0.794872,
+      "synonym_a": 0.467949,
+      "combo_a": 0.532051,
+      "unseen_b": 0.461538
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.975309,
+      "order": 0.945988,
+      "percent": 0.975309,
+      "synonym_a": 0.712963,
+      "combo_a": 0.493827,
+      "unseen_b": 0.515432
+     },
+     "2": {
+      "original": 0.935185,
+      "order": 0.915123,
+      "percent": 0.935185,
+      "synonym_a": 0.919753,
+      "combo_a": 0.773148,
+      "unseen_b": 0.757716
+     },
+     "3": {
+      "original": 0.795699,
+      "order": 0.784946,
+      "percent": 0.771505,
+      "synonym_a": 0.5,
+      "combo_a": 0.537634,
+      "unseen_b": 0.486559
+     }
+    }
+   },
+   "SYNONYM": {
+    "per_family": {
+     "original": 0.897059,
+     "order": 0.679902,
+     "percent": 0.897059,
+     "synonym_a": 0.897059,
+     "combo_a": 0.660294,
+     "unseen_b": 0.664706
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.836957,
+      "order": 0.528986,
+      "percent": 0.836957,
+      "synonym_a": 0.836957,
+      "combo_a": 0.492754,
+      "unseen_b": 0.518116
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 0.854167,
+      "order": 0.854167,
+      "percent": 0.854167,
+      "synonym_a": 0.854167,
+      "combo_a": 0.854167,
+      "unseen_b": 0.854167
+     },
+     "correlation": {
+      "original": 0.963768,
+      "order": 0.554348,
+      "percent": 0.963768,
+      "synonym_a": 0.963768,
+      "combo_a": 0.521739,
+      "unseen_b": 0.557971
+     },
+     "det-counterfactual": {
+      "original": 0.753623,
+      "order": 0.753623,
+      "percent": 0.753623,
+      "synonym_a": 0.753623,
+      "combo_a": 0.757246,
+      "unseen_b": 0.757246
+     },
+     "ett": {
+      "original": 0.793651,
+      "order": 0.539683,
+      "percent": 0.793651,
+      "synonym_a": 0.793651,
+      "combo_a": 0.496032,
+      "unseen_b": 0.503968
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.520833,
+      "percent": 0.979167,
+      "synonym_a": 0.979167,
+      "combo_a": 0.583333,
+      "unseen_b": 0.458333
+     },
+     "marginal": {
+      "original": 0.984568,
+      "order": 0.746914,
+      "percent": 0.984568,
+      "synonym_a": 0.984568,
+      "combo_a": 0.70679,
+      "unseen_b": 0.697531
+     },
+     "nde": {
+      "original": 0.95,
+      "order": 0.416667,
+      "percent": 0.95,
+      "synonym_a": 0.95,
+      "combo_a": 0.566667,
+      "unseen_b": 0.5
+     },
+     "nie": {
+      "original": 0.878205,
+      "order": 0.557692,
+      "percent": 0.878205,
+      "synonym_a": 0.878205,
+      "combo_a": 0.49359,
+      "unseen_b": 0.512821
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.975309,
+      "order": 0.648148,
+      "percent": 0.975309,
+      "synonym_a": 0.975309,
+      "combo_a": 0.618827,
+      "unseen_b": 0.62037
+     },
+     "2": {
+      "original": 0.919753,
+      "order": 0.78858,
+      "percent": 0.919753,
+      "synonym_a": 0.919753,
+      "combo_a": 0.773148,
+      "unseen_b": 0.783951
+     },
+     "3": {
+      "original": 0.80914,
+      "order": 0.612903,
+      "percent": 0.80914,
+      "synonym_a": 0.80914,
+      "combo_a": 0.598118,
+      "unseen_b": 0.599462
+     }
+    }
+   },
+   "PCT+REORDER": {
+    "per_family": {
+     "original": 0.897059,
+     "order": 0.877451,
+     "percent": 0.897059,
+     "synonym_a": 0.70098,
+     "combo_a": 0.597549,
+     "unseen_b": 0.579902
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.873188,
+      "order": 0.826087,
+      "percent": 0.873188,
+      "synonym_a": 0.836957,
+      "combo_a": 0.492754,
+      "unseen_b": 0.518116
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 0.854167,
+      "order": 0.854167,
+      "percent": 0.854167,
+      "synonym_a": 0.854167,
+      "combo_a": 0.854167,
+      "unseen_b": 0.5
+     },
+     "correlation": {
+      "original": 0.963768,
+      "order": 0.931159,
+      "percent": 0.963768,
+      "synonym_a": 0.963768,
+      "combo_a": 0.521739,
+      "unseen_b": 0.557971
+     },
+     "det-counterfactual": {
+      "original": 0.753623,
+      "order": 0.753623,
+      "percent": 0.753623,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "ett": {
+      "original": 0.793651,
+      "order": 0.869048,
+      "percent": 0.793651,
+      "synonym_a": 0.527778,
+      "combo_a": 0.59127,
+      "unseen_b": 0.507937
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.895833,
+      "percent": 0.979167,
+      "synonym_a": 0.791667,
+      "combo_a": 0.520833,
+      "unseen_b": 0.4375
+     },
+     "marginal": {
+      "original": 0.984568,
+      "order": 0.966049,
+      "percent": 0.984568,
+      "synonym_a": 0.487654,
+      "combo_a": 0.466049,
+      "unseen_b": 0.490741
+     },
+     "nde": {
+      "original": 0.95,
+      "order": 0.616667,
+      "percent": 0.95,
+      "synonym_a": 0.466667,
+      "combo_a": 0.416667,
+      "unseen_b": 0.333333
+     },
+     "nie": {
+      "original": 0.814103,
+      "order": 0.769231,
+      "percent": 0.814103,
+      "synonym_a": 0.467949,
+      "combo_a": 0.551282,
+      "unseen_b": 0.461538
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.975309,
+      "order": 0.945988,
+      "percent": 0.975309,
+      "synonym_a": 0.712963,
+      "combo_a": 0.493827,
+      "unseen_b": 0.515432
+     },
+     "2": {
+      "original": 0.935185,
+      "order": 0.915123,
+      "percent": 0.935185,
+      "synonym_a": 0.919753,
+      "combo_a": 0.773148,
+      "unseen_b": 0.757716
+     },
+     "3": {
+      "original": 0.795699,
+      "order": 0.784946,
+      "percent": 0.795699,
+      "synonym_a": 0.5,
+      "combo_a": 0.534946,
+      "unseen_b": 0.481183
+     }
+    }
+   },
+   "FULL": {
+    "per_family": {
+     "original": 0.897059,
+     "order": 0.877451,
+     "percent": 0.897059,
+     "synonym_a": 0.897059,
+     "combo_a": 0.879412,
+     "unseen_b": 0.882353
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.873188,
+      "order": 0.826087,
+      "percent": 0.873188,
+      "synonym_a": 0.873188,
+      "combo_a": 0.82971,
+      "unseen_b": 0.836957
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 0.854167,
+      "order": 0.854167,
+      "percent": 0.854167,
+      "synonym_a": 0.854167,
+      "combo_a": 0.854167,
+      "unseen_b": 0.854167
+     },
+     "correlation": {
+      "original": 0.963768,
+      "order": 0.931159,
+      "percent": 0.963768,
+      "synonym_a": 0.963768,
+      "combo_a": 0.934783,
+      "unseen_b": 0.934783
+     },
+     "det-counterfactual": {
+      "original": 0.753623,
+      "order": 0.753623,
+      "percent": 0.753623,
+      "synonym_a": 0.753623,
+      "combo_a": 0.757246,
+      "unseen_b": 0.757246
+     },
+     "ett": {
+      "original": 0.793651,
+      "order": 0.869048,
+      "percent": 0.793651,
+      "synonym_a": 0.793651,
+      "combo_a": 0.84127,
+      "unseen_b": 0.861111
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.895833,
+      "percent": 0.979167,
+      "synonym_a": 0.979167,
+      "combo_a": 0.833333,
+      "unseen_b": 0.895833
+     },
+     "marginal": {
+      "original": 0.984568,
+      "order": 0.966049,
+      "percent": 0.984568,
+      "synonym_a": 0.984568,
+      "combo_a": 0.969136,
+      "unseen_b": 0.966049
+     },
+     "nde": {
+      "original": 0.95,
+      "order": 0.616667,
+      "percent": 0.95,
+      "synonym_a": 0.95,
+      "combo_a": 0.783333,
+      "unseen_b": 0.716667
+     },
+     "nie": {
+      "original": 0.814103,
+      "order": 0.769231,
+      "percent": 0.814103,
+      "synonym_a": 0.814103,
+      "combo_a": 0.769231,
+      "unseen_b": 0.775641
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.975309,
+      "order": 0.945988,
+      "percent": 0.975309,
+      "synonym_a": 0.975309,
+      "combo_a": 0.944444,
+      "unseen_b": 0.947531
+     },
+     "2": {
+      "original": 0.935185,
+      "order": 0.915123,
+      "percent": 0.935185,
+      "synonym_a": 0.935185,
+      "combo_a": 0.916667,
+      "unseen_b": 0.919753
+     },
+     "3": {
+      "original": 0.795699,
+      "order": 0.784946,
+      "percent": 0.795699,
+      "synonym_a": 0.795699,
+      "combo_a": 0.790323,
+      "unseen_b": 0.793011
+     }
+    }
+   },
+   "LEARNED": {
+    "per_family": {
+     "original": 0.897059,
+     "order": 0.877451,
+     "percent": 0.897059,
+     "synonym_a": 0.897059,
+     "combo_a": 0.879412,
+     "unseen_b": 0.882353
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.873188,
+      "order": 0.826087,
+      "percent": 0.873188,
+      "synonym_a": 0.873188,
+      "combo_a": 0.82971,
+      "unseen_b": 0.836957
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 0.854167,
+      "order": 0.854167,
+      "percent": 0.854167,
+      "synonym_a": 0.854167,
+      "combo_a": 0.854167,
+      "unseen_b": 0.854167
+     },
+     "correlation": {
+      "original": 0.963768,
+      "order": 0.931159,
+      "percent": 0.963768,
+      "synonym_a": 0.963768,
+      "combo_a": 0.934783,
+      "unseen_b": 0.934783
+     },
+     "det-counterfactual": {
+      "original": 0.753623,
+      "order": 0.753623,
+      "percent": 0.753623,
+      "synonym_a": 0.753623,
+      "combo_a": 0.757246,
+      "unseen_b": 0.757246
+     },
+     "ett": {
+      "original": 0.793651,
+      "order": 0.869048,
+      "percent": 0.793651,
+      "synonym_a": 0.793651,
+      "combo_a": 0.84127,
+      "unseen_b": 0.861111
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.895833,
+      "percent": 0.979167,
+      "synonym_a": 0.979167,
+      "combo_a": 0.833333,
+      "unseen_b": 0.895833
+     },
+     "marginal": {
+      "original": 0.984568,
+      "order": 0.966049,
+      "percent": 0.984568,
+      "synonym_a": 0.984568,
+      "combo_a": 0.969136,
+      "unseen_b": 0.966049
+     },
+     "nde": {
+      "original": 0.95,
+      "order": 0.616667,
+      "percent": 0.95,
+      "synonym_a": 0.95,
+      "combo_a": 0.783333,
+      "unseen_b": 0.716667
+     },
+     "nie": {
+      "original": 0.814103,
+      "order": 0.769231,
+      "percent": 0.814103,
+      "synonym_a": 0.814103,
+      "combo_a": 0.769231,
+      "unseen_b": 0.775641
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.975309,
+      "order": 0.945988,
+      "percent": 0.975309,
+      "synonym_a": 0.975309,
+      "combo_a": 0.944444,
+      "unseen_b": 0.947531
+     },
+     "2": {
+      "original": 0.935185,
+      "order": 0.915123,
+      "percent": 0.935185,
+      "synonym_a": 0.935185,
+      "combo_a": 0.916667,
+      "unseen_b": 0.919753
+     },
+     "3": {
+      "original": 0.795699,
+      "order": 0.784946,
+      "percent": 0.795699,
+      "synonym_a": 0.795699,
+      "combo_a": 0.790323,
+      "unseen_b": 0.793011
+     }
+    }
+   },
+   "META": {
+    "per_family": {
+     "original": 0.897059,
+     "order": 0.868627,
+     "percent": 0.885784,
+     "synonym_a": 0.858333,
+     "combo_a": 0.836765,
+     "unseen_b": 0.829902
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.873188,
+      "order": 0.826087,
+      "percent": 0.873188,
+      "synonym_a": 0.873188,
+      "combo_a": 0.82971,
+      "unseen_b": 0.836957
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 0.854167,
+      "order": 0.854167,
+      "percent": 0.854167,
+      "synonym_a": 0.854167,
+      "combo_a": 0.854167,
+      "unseen_b": 0.5
+     },
+     "correlation": {
+      "original": 0.963768,
+      "order": 0.931159,
+      "percent": 0.963768,
+      "synonym_a": 0.963768,
+      "combo_a": 0.934783,
+      "unseen_b": 0.934783
+     },
+     "det-counterfactual": {
+      "original": 0.753623,
+      "order": 0.753623,
+      "percent": 0.753623,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "ett": {
+      "original": 0.793651,
+      "order": 0.869048,
+      "percent": 0.793651,
+      "synonym_a": 0.793651,
+      "combo_a": 0.84127,
+      "unseen_b": 0.861111
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.520833,
+      "percent": 0.5,
+      "synonym_a": 0.791667,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "marginal": {
+      "original": 0.984568,
+      "order": 0.966049,
+      "percent": 0.984568,
+      "synonym_a": 0.984568,
+      "combo_a": 0.969136,
+      "unseen_b": 0.966049
+     },
+     "nde": {
+      "original": 0.95,
+      "order": 0.616667,
+      "percent": 0.95,
+      "synonym_a": 0.95,
+      "combo_a": 0.783333,
+      "unseen_b": 0.716667
+     },
+     "nie": {
+      "original": 0.814103,
+      "order": 0.769231,
+      "percent": 0.814103,
+      "synonym_a": 0.814103,
+      "combo_a": 0.769231,
+      "unseen_b": 0.775641
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.975309,
+      "order": 0.91821,
+      "percent": 0.939815,
+      "synonym_a": 0.96142,
+      "combo_a": 0.919753,
+      "unseen_b": 0.91821
+     },
+     "2": {
+      "original": 0.935185,
+      "order": 0.915123,
+      "percent": 0.935185,
+      "synonym_a": 0.935185,
+      "combo_a": 0.916667,
+      "unseen_b": 0.893519
+     },
+     "3": {
+      "original": 0.795699,
+      "order": 0.784946,
+      "percent": 0.795699,
+      "synonym_a": 0.701613,
+      "combo_a": 0.694892,
+      "unseen_b": 0.697581
+     }
+    }
+   }
+  },
+  "replication": {
+   "BASE": {
+    "per_family": {
+     "original": 0.891489,
+     "order": 0.666312,
+     "percent": 0.620567,
+     "synonym_a": 0.704965,
+     "combo_a": 0.587234,
+     "unseen_b": 0.578723
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.805556,
+      "order": 0.502525,
+      "percent": 0.5,
+      "synonym_a": 0.805556,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 0.5
+     },
+     "correlation": {
+      "original": 0.967172,
+      "order": 0.563131,
+      "percent": 0.5,
+      "synonym_a": 0.967172,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "det-counterfactual": {
+      "original": 0.737374,
+      "order": 0.737374,
+      "percent": 0.737374,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "ett": {
+      "original": 0.818966,
+      "order": 0.517241,
+      "percent": 0.5,
+      "synonym_a": 0.488506,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.458333,
+      "percent": 0.5,
+      "synonym_a": 0.791667,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "marginal": {
+      "original": 0.954955,
+      "order": 0.713964,
+      "percent": 0.5,
+      "synonym_a": 0.518018,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "nde": {
+      "original": 0.940476,
+      "order": 0.52381,
+      "percent": 0.5,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "nie": {
+      "original": 0.893519,
+      "order": 0.509259,
+      "percent": 0.5,
+      "synonym_a": 0.537037,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.961712,
+      "order": 0.632883,
+      "percent": 0.5,
+      "synonym_a": 0.733108,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "2": {
+      "original": 0.913288,
+      "order": 0.778153,
+      "percent": 0.777027,
+      "synonym_a": 0.913288,
+      "combo_a": 0.777027,
+      "unseen_b": 0.75
+     },
+     "3": {
+      "original": 0.813218,
+      "order": 0.599617,
+      "percent": 0.590038,
+      "synonym_a": 0.503831,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     }
+    }
+   },
+   "PERCENT": {
+    "per_family": {
+     "original": 0.891489,
+     "order": 0.666312,
+     "percent": 0.891489,
+     "synonym_a": 0.704965,
+     "combo_a": 0.599291,
+     "unseen_b": 0.601418
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.805556,
+      "order": 0.502525,
+      "percent": 0.805556,
+      "synonym_a": 0.805556,
+      "combo_a": 0.482323,
+      "unseen_b": 0.5
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 0.5
+     },
+     "correlation": {
+      "original": 0.967172,
+      "order": 0.563131,
+      "percent": 0.967172,
+      "synonym_a": 0.967172,
+      "combo_a": 0.563131,
+      "unseen_b": 0.613636
+     },
+     "det-counterfactual": {
+      "original": 0.737374,
+      "order": 0.737374,
+      "percent": 0.737374,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "ett": {
+      "original": 0.818966,
+      "order": 0.517241,
+      "percent": 0.818966,
+      "synonym_a": 0.488506,
+      "combo_a": 0.474138,
+      "unseen_b": 0.554598
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.458333,
+      "percent": 0.979167,
+      "synonym_a": 0.791667,
+      "combo_a": 0.4375,
+      "unseen_b": 0.604167
+     },
+     "marginal": {
+      "original": 0.954955,
+      "order": 0.713964,
+      "percent": 0.954955,
+      "synonym_a": 0.518018,
+      "combo_a": 0.538288,
+      "unseen_b": 0.488739
+     },
+     "nde": {
+      "original": 0.940476,
+      "order": 0.52381,
+      "percent": 0.940476,
+      "synonym_a": 0.5,
+      "combo_a": 0.464286,
+      "unseen_b": 0.488095
+     },
+     "nie": {
+      "original": 0.893519,
+      "order": 0.509259,
+      "percent": 0.893519,
+      "synonym_a": 0.537037,
+      "combo_a": 0.564815,
+      "unseen_b": 0.50463
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.961712,
+      "order": 0.632883,
+      "percent": 0.961712,
+      "synonym_a": 0.733108,
+      "combo_a": 0.543919,
+      "unseen_b": 0.550676
+     },
+     "2": {
+      "original": 0.913288,
+      "order": 0.778153,
+      "percent": 0.913288,
+      "synonym_a": 0.913288,
+      "combo_a": 0.769144,
+      "unseen_b": 0.75
+     },
+     "3": {
+      "original": 0.813218,
+      "order": 0.599617,
+      "percent": 0.813218,
+      "synonym_a": 0.503831,
+      "combo_a": 0.501916,
+      "unseen_b": 0.518199
+     }
+    }
+   },
+   "REORDER": {
+    "per_family": {
+     "original": 0.884397,
+     "order": 0.871277,
+     "percent": 0.879433,
+     "synonym_a": 0.704965,
+     "combo_a": 0.598582,
+     "unseen_b": 0.602837
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.840909,
+      "order": 0.815657,
+      "percent": 0.840909,
+      "synonym_a": 0.805556,
+      "combo_a": 0.482323,
+      "unseen_b": 0.5
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 0.5
+     },
+     "correlation": {
+      "original": 0.967172,
+      "order": 0.931818,
+      "percent": 0.967172,
+      "synonym_a": 0.967172,
+      "combo_a": 0.563131,
+      "unseen_b": 0.613636
+     },
+     "det-counterfactual": {
+      "original": 0.737374,
+      "order": 0.737374,
+      "percent": 0.737374,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "ett": {
+      "original": 0.804598,
+      "order": 0.833333,
+      "percent": 0.804598,
+      "synonym_a": 0.488506,
+      "combo_a": 0.474138,
+      "unseen_b": 0.554598
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.979167,
+      "percent": 0.979167,
+      "synonym_a": 0.791667,
+      "combo_a": 0.4375,
+      "unseen_b": 0.604167
+     },
+     "marginal": {
+      "original": 0.954955,
+      "order": 0.936937,
+      "percent": 0.954955,
+      "synonym_a": 0.518018,
+      "combo_a": 0.538288,
+      "unseen_b": 0.488739
+     },
+     "nde": {
+      "original": 0.940476,
+      "order": 0.833333,
+      "percent": 0.785714,
+      "synonym_a": 0.5,
+      "combo_a": 0.488095,
+      "unseen_b": 0.52381
+     },
+     "nie": {
+      "original": 0.759259,
+      "order": 0.731481,
+      "percent": 0.75463,
+      "synonym_a": 0.537037,
+      "combo_a": 0.546296,
+      "unseen_b": 0.509259
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.961712,
+      "order": 0.936937,
+      "percent": 0.961712,
+      "synonym_a": 0.733108,
+      "combo_a": 0.543919,
+      "unseen_b": 0.550676
+     },
+     "2": {
+      "original": 0.929054,
+      "order": 0.917793,
+      "percent": 0.929054,
+      "synonym_a": 0.913288,
+      "combo_a": 0.769144,
+      "unseen_b": 0.75
+     },
+     "3": {
+      "original": 0.780651,
+      "order": 0.775862,
+      "percent": 0.767241,
+      "synonym_a": 0.503831,
+      "combo_a": 0.5,
+      "unseen_b": 0.522031
+     }
+    }
+   },
+   "SYNONYM": {
+    "per_family": {
+     "original": 0.891489,
+     "order": 0.666312,
+     "percent": 0.891489,
+     "synonym_a": 0.891489,
+     "combo_a": 0.658156,
+     "unseen_b": 0.670922
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.805556,
+      "order": 0.502525,
+      "percent": 0.805556,
+      "synonym_a": 0.805556,
+      "combo_a": 0.482323,
+      "unseen_b": 0.5
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "correlation": {
+      "original": 0.967172,
+      "order": 0.563131,
+      "percent": 0.967172,
+      "synonym_a": 0.967172,
+      "combo_a": 0.563131,
+      "unseen_b": 0.613636
+     },
+     "det-counterfactual": {
+      "original": 0.737374,
+      "order": 0.737374,
+      "percent": 0.737374,
+      "synonym_a": 0.737374,
+      "combo_a": 0.737374,
+      "unseen_b": 0.739899
+     },
+     "ett": {
+      "original": 0.818966,
+      "order": 0.517241,
+      "percent": 0.818966,
+      "synonym_a": 0.818966,
+      "combo_a": 0.491379,
+      "unseen_b": 0.522989
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.458333,
+      "percent": 0.979167,
+      "synonym_a": 0.979167,
+      "combo_a": 0.458333,
+      "unseen_b": 0.520833
+     },
+     "marginal": {
+      "original": 0.954955,
+      "order": 0.713964,
+      "percent": 0.954955,
+      "synonym_a": 0.954955,
+      "combo_a": 0.72973,
+      "unseen_b": 0.709459
+     },
+     "nde": {
+      "original": 0.940476,
+      "order": 0.52381,
+      "percent": 0.940476,
+      "synonym_a": 0.940476,
+      "combo_a": 0.428571,
+      "unseen_b": 0.416667
+     },
+     "nie": {
+      "original": 0.893519,
+      "order": 0.509259,
+      "percent": 0.893519,
+      "synonym_a": 0.893519,
+      "combo_a": 0.486111,
+      "unseen_b": 0.50463
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.961712,
+      "order": 0.632883,
+      "percent": 0.961712,
+      "synonym_a": 0.961712,
+      "combo_a": 0.640766,
+      "unseen_b": 0.656532
+     },
+     "2": {
+      "original": 0.913288,
+      "order": 0.778153,
+      "percent": 0.913288,
+      "synonym_a": 0.913288,
+      "combo_a": 0.769144,
+      "unseen_b": 0.777027
+     },
+     "3": {
+      "original": 0.813218,
+      "order": 0.599617,
+      "percent": 0.813218,
+      "synonym_a": 0.813218,
+      "combo_a": 0.578544,
+      "unseen_b": 0.592912
+     }
+    }
+   },
+   "PCT+REORDER": {
+    "per_family": {
+     "original": 0.884397,
+     "order": 0.871277,
+     "percent": 0.884397,
+     "synonym_a": 0.704965,
+     "combo_a": 0.599291,
+     "unseen_b": 0.601418
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.840909,
+      "order": 0.815657,
+      "percent": 0.840909,
+      "synonym_a": 0.805556,
+      "combo_a": 0.482323,
+      "unseen_b": 0.5
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 0.5
+     },
+     "correlation": {
+      "original": 0.967172,
+      "order": 0.931818,
+      "percent": 0.967172,
+      "synonym_a": 0.967172,
+      "combo_a": 0.563131,
+      "unseen_b": 0.613636
+     },
+     "det-counterfactual": {
+      "original": 0.737374,
+      "order": 0.737374,
+      "percent": 0.737374,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "ett": {
+      "original": 0.804598,
+      "order": 0.833333,
+      "percent": 0.804598,
+      "synonym_a": 0.488506,
+      "combo_a": 0.474138,
+      "unseen_b": 0.554598
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.979167,
+      "percent": 0.979167,
+      "synonym_a": 0.791667,
+      "combo_a": 0.4375,
+      "unseen_b": 0.604167
+     },
+     "marginal": {
+      "original": 0.954955,
+      "order": 0.936937,
+      "percent": 0.954955,
+      "synonym_a": 0.518018,
+      "combo_a": 0.538288,
+      "unseen_b": 0.488739
+     },
+     "nde": {
+      "original": 0.940476,
+      "order": 0.833333,
+      "percent": 0.940476,
+      "synonym_a": 0.5,
+      "combo_a": 0.464286,
+      "unseen_b": 0.488095
+     },
+     "nie": {
+      "original": 0.759259,
+      "order": 0.731481,
+      "percent": 0.759259,
+      "synonym_a": 0.537037,
+      "combo_a": 0.564815,
+      "unseen_b": 0.50463
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.961712,
+      "order": 0.936937,
+      "percent": 0.961712,
+      "synonym_a": 0.733108,
+      "combo_a": 0.543919,
+      "unseen_b": 0.550676
+     },
+     "2": {
+      "original": 0.929054,
+      "order": 0.917793,
+      "percent": 0.929054,
+      "synonym_a": 0.913288,
+      "combo_a": 0.769144,
+      "unseen_b": 0.75
+     },
+     "3": {
+      "original": 0.780651,
+      "order": 0.775862,
+      "percent": 0.780651,
+      "synonym_a": 0.503831,
+      "combo_a": 0.501916,
+      "unseen_b": 0.518199
+     }
+    }
+   },
+   "FULL": {
+    "per_family": {
+     "original": 0.884397,
+     "order": 0.871277,
+     "percent": 0.884397,
+     "synonym_a": 0.884397,
+     "combo_a": 0.875532,
+     "unseen_b": 0.870922
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.840909,
+      "order": 0.815657,
+      "percent": 0.840909,
+      "synonym_a": 0.840909,
+      "combo_a": 0.813131,
+      "unseen_b": 0.813131
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "correlation": {
+      "original": 0.967172,
+      "order": 0.931818,
+      "percent": 0.967172,
+      "synonym_a": 0.967172,
+      "combo_a": 0.941919,
+      "unseen_b": 0.941919
+     },
+     "det-counterfactual": {
+      "original": 0.737374,
+      "order": 0.737374,
+      "percent": 0.737374,
+      "synonym_a": 0.737374,
+      "combo_a": 0.737374,
+      "unseen_b": 0.739899
+     },
+     "ett": {
+      "original": 0.804598,
+      "order": 0.833333,
+      "percent": 0.804598,
+      "synonym_a": 0.804598,
+      "combo_a": 0.83908,
+      "unseen_b": 0.827586
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.979167,
+      "percent": 0.979167,
+      "synonym_a": 0.979167,
+      "combo_a": 0.979167,
+      "unseen_b": 0.979167
+     },
+     "marginal": {
+      "original": 0.954955,
+      "order": 0.936937,
+      "percent": 0.954955,
+      "synonym_a": 0.954955,
+      "combo_a": 0.943694,
+      "unseen_b": 0.939189
+     },
+     "nde": {
+      "original": 0.940476,
+      "order": 0.833333,
+      "percent": 0.940476,
+      "synonym_a": 0.940476,
+      "combo_a": 0.809524,
+      "unseen_b": 0.761905
+     },
+     "nie": {
+      "original": 0.759259,
+      "order": 0.731481,
+      "percent": 0.759259,
+      "synonym_a": 0.759259,
+      "combo_a": 0.759259,
+      "unseen_b": 0.740741
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.961712,
+      "order": 0.936937,
+      "percent": 0.961712,
+      "synonym_a": 0.961712,
+      "combo_a": 0.94482,
+      "unseen_b": 0.942568
+     },
+     "2": {
+      "original": 0.929054,
+      "order": 0.917793,
+      "percent": 0.929054,
+      "synonym_a": 0.929054,
+      "combo_a": 0.916667,
+      "unseen_b": 0.916667
+     },
+     "3": {
+      "original": 0.780651,
+      "order": 0.775862,
+      "percent": 0.780651,
+      "synonym_a": 0.780651,
+      "combo_a": 0.781609,
+      "unseen_b": 0.771073
+     }
+    }
+   },
+   "LEARNED": {
+    "per_family": {
+     "original": 0.884397,
+     "order": 0.871277,
+     "percent": 0.884397,
+     "synonym_a": 0.884397,
+     "combo_a": 0.875532,
+     "unseen_b": 0.870922
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.840909,
+      "order": 0.815657,
+      "percent": 0.840909,
+      "synonym_a": 0.840909,
+      "combo_a": 0.813131,
+      "unseen_b": 0.813131
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "correlation": {
+      "original": 0.967172,
+      "order": 0.931818,
+      "percent": 0.967172,
+      "synonym_a": 0.967172,
+      "combo_a": 0.941919,
+      "unseen_b": 0.941919
+     },
+     "det-counterfactual": {
+      "original": 0.737374,
+      "order": 0.737374,
+      "percent": 0.737374,
+      "synonym_a": 0.737374,
+      "combo_a": 0.737374,
+      "unseen_b": 0.739899
+     },
+     "ett": {
+      "original": 0.804598,
+      "order": 0.833333,
+      "percent": 0.804598,
+      "synonym_a": 0.804598,
+      "combo_a": 0.83908,
+      "unseen_b": 0.827586
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.979167,
+      "percent": 0.979167,
+      "synonym_a": 0.979167,
+      "combo_a": 0.979167,
+      "unseen_b": 0.979167
+     },
+     "marginal": {
+      "original": 0.954955,
+      "order": 0.936937,
+      "percent": 0.954955,
+      "synonym_a": 0.954955,
+      "combo_a": 0.943694,
+      "unseen_b": 0.939189
+     },
+     "nde": {
+      "original": 0.940476,
+      "order": 0.833333,
+      "percent": 0.940476,
+      "synonym_a": 0.940476,
+      "combo_a": 0.809524,
+      "unseen_b": 0.761905
+     },
+     "nie": {
+      "original": 0.759259,
+      "order": 0.731481,
+      "percent": 0.759259,
+      "synonym_a": 0.759259,
+      "combo_a": 0.759259,
+      "unseen_b": 0.740741
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.961712,
+      "order": 0.936937,
+      "percent": 0.961712,
+      "synonym_a": 0.961712,
+      "combo_a": 0.94482,
+      "unseen_b": 0.942568
+     },
+     "2": {
+      "original": 0.929054,
+      "order": 0.917793,
+      "percent": 0.929054,
+      "synonym_a": 0.929054,
+      "combo_a": 0.916667,
+      "unseen_b": 0.916667
+     },
+     "3": {
+      "original": 0.780651,
+      "order": 0.775862,
+      "percent": 0.780651,
+      "synonym_a": 0.780651,
+      "combo_a": 0.781609,
+      "unseen_b": 0.771073
+     }
+    }
+   },
+   "META": {
+    "per_family": {
+     "original": 0.884397,
+     "order": 0.862411,
+     "percent": 0.876241,
+     "synonym_a": 0.847872,
+     "combo_a": 0.834043,
+     "unseen_b": 0.820567
+    },
+    "per_query_type": {
+     "ate": {
+      "original": 0.840909,
+      "order": 0.815657,
+      "percent": 0.840909,
+      "synonym_a": 0.840909,
+      "combo_a": 0.813131,
+      "unseen_b": 0.813131
+     },
+     "backadj": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 1.0
+     },
+     "collider_bias": {
+      "original": 1.0,
+      "order": 1.0,
+      "percent": 1.0,
+      "synonym_a": 1.0,
+      "combo_a": 1.0,
+      "unseen_b": 0.5
+     },
+     "correlation": {
+      "original": 0.967172,
+      "order": 0.931818,
+      "percent": 0.967172,
+      "synonym_a": 0.967172,
+      "combo_a": 0.941919,
+      "unseen_b": 0.941919
+     },
+     "det-counterfactual": {
+      "original": 0.737374,
+      "order": 0.737374,
+      "percent": 0.737374,
+      "synonym_a": 0.5,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "ett": {
+      "original": 0.804598,
+      "order": 0.833333,
+      "percent": 0.804598,
+      "synonym_a": 0.804598,
+      "combo_a": 0.83908,
+      "unseen_b": 0.827586
+     },
+     "exp_away": {
+      "original": 0.979167,
+      "order": 0.458333,
+      "percent": 0.5,
+      "synonym_a": 0.791667,
+      "combo_a": 0.5,
+      "unseen_b": 0.5
+     },
+     "marginal": {
+      "original": 0.954955,
+      "order": 0.936937,
+      "percent": 0.954955,
+      "synonym_a": 0.954955,
+      "combo_a": 0.943694,
+      "unseen_b": 0.939189
+     },
+     "nde": {
+      "original": 0.940476,
+      "order": 0.833333,
+      "percent": 0.940476,
+      "synonym_a": 0.940476,
+      "combo_a": 0.809524,
+      "unseen_b": 0.761905
+     },
+     "nie": {
+      "original": 0.759259,
+      "order": 0.731481,
+      "percent": 0.759259,
+      "synonym_a": 0.759259,
+      "combo_a": 0.759259,
+      "unseen_b": 0.740741
+     }
+    },
+    "rung": {
+     "1": {
+      "original": 0.961712,
+      "order": 0.908784,
+      "percent": 0.935811,
+      "synonym_a": 0.951577,
+      "combo_a": 0.918919,
+      "unseen_b": 0.916667
+     },
+     "2": {
+      "original": 0.929054,
+      "order": 0.917793,
+      "percent": 0.929054,
+      "synonym_a": 0.929054,
+      "combo_a": 0.916667,
+      "unseen_b": 0.88964
+     },
+     "3": {
+      "original": 0.780651,
+      "order": 0.775862,
+      "percent": 0.780651,
+      "synonym_a": 0.690613,
+      "combo_a": 0.691571,
+      "unseen_b": 0.680077
+     }
+    }
+   }
+  }
+ },
+ "rows_scored": 233280,
+ "hypotheses": {
+  "H1_base_surface_fragility": {
+   "claim": "the unchanged solver loses at least 10 points on combo_a vs original",
+   "primary": {
+    "original": 0.897059,
+    "combo_a": 0.587745,
+    "drop_points": 30.93
+   },
+   "replication": {
+    "original": 0.891489,
+    "combo_a": 0.587234
+   },
+   "verdict": "SUPPORTED"
+  },
+  "H2_reorder_gain": {
+   "claim": "REORDER improves combo_a by at least 15 points over BASE on both salts",
+   "primary": {
+    "base": 0.587745,
+    "reorder": 0.598529,
+    "gain": 0.010784
+   },
+   "replication": {
+    "base": 0.587234,
+    "reorder": 0.598582
+   },
+   "verdict": "NOT_SUPPORTED"
+  },
+  "H3_full_recovery": {
+   "claim": "FULL recovers at least 90% of the BASE original accuracy on combo_a and unseen_b",
+   "primary": {
+    "base_original": 0.897059,
+    "full_combo": 0.879412,
+    "full_unseen": 0.882353,
+    "ratio_combo": 0.9803
+   },
+   "replication": {
+    "base_original": 0.891489,
+    "full_combo": 0.875532,
+    "full_unseen": 0.870922
+   },
+   "verdict": "SUPPORTED"
+  },
+  "H4_retention": {
+   "claim": "FULL original accuracy is within 2 points of BASE original on both salts",
+   "primary": {
+    "base": 0.897059,
+    "full": 0.897059,
+    "delta": 0.0
+   },
+   "replication": {
+    "base": 0.891489,
+    "full": 0.884397
+   },
+   "verdict": "SUPPORTED"
+  },
+  "H5_composition": {
+   "claim": "FULL beats the best single operator on combo_a by at least 3 points",
+   "primary": {
+    "full": 0.879412,
+    "best_single": 0.660294,
+    "gain": 0.219118
+   },
+   "replication": {
+    "full": 0.875532,
+    "best_single": 0.658156
+   },
+   "verdict": "SUPPORTED"
+  },
+  "H6_unseen_transfer": {
+   "claim": "FULL on unseen_b is within 5 points of FULL on combo_a and within 10 points of BASE original",
+   "primary": {
+    "combo": 0.879412,
+    "unseen": 0.882353,
+    "drop": -0.002941
+   },
+   "replication": {
+    "combo": 0.875532,
+    "unseen": 0.870922
+   },
+   "verdict": "SUPPORTED"
+  },
+  "H7_learned_policy": {
+   "claim": "the development-selected global policy is within 2 points of FULL on unseen_b",
+   "primary": {
+    "learned": 0.882353,
+    "full": 0.882353,
+    "delta": 0.0
+   },
+   "selected_ops": [
+    "percent",
+    "reorder",
+    "synonym"
+   ],
+   "verdict": "SUPPORTED"
+  },
+  "H8_meta_policy": {
+   "claim": "the per-query-type acquisition policy (generation 2) beats the global policy (generation 1) on unseen_b by at least 1 point",
+   "primary": {
+    "global": 0.882353,
+    "meta": 0.829902,
+    "gain": -0.052451
+   },
+   "replication": {
+    "global": 0.870922,
+    "meta": 0.820567
+   },
+   "verdict": "NOT_SUPPORTED"
+  },
+  "H9_replication": {
+   "claim": "the H1-H6 directions hold on the replication salt",
+   "verdict": "PARTIAL"
+  },
+  "H10_no_answer_leak": {
+   "claim": "normalisation and policy selection receive no answer, groundtruth, estimand or reasoning field",
+   "verdict": "SUPPORTED",
+   "evidence": "rows_for() copies only background, given_info, question, query_type, rung; answer is read in _eval_policy only"
+  }
+ },
+ "paired": {
+  "primary_combo_base_vs_full": {
+   "lost": 739,
+   "gained": 144,
+   "p_two_sided": 4.969475238334213e-97
+  },
+  "primary_original_base_vs_full": {
+   "lost": 18,
+   "gained": 18,
+   "p_two_sided": 1.0
+  },
+  "primary_unseen_base_vs_full": {
+   "lost": 753,
+   "gained": 135,
+   "p_two_sided": 1.0285132903733473e-104
+  },
+  "primary_unseen_learned_vs_meta": {
+   "lost": 51,
+   "gained": 158,
+   "p_two_sided": 6.239126209293111e-14
+  },
+  "replication_combo_base_vs_full": {
+   "lost": 1008,
+   "gained": 195,
+   "p_two_sided": 1.8354740910514397e-132
+  }
+ },
+ "verdict": "PARTIAL_OR_NEGATIVE",
+ "capability_registry": {
+  "schema": "cain42.acx.capability_registry.v1",
+  "chain": [
+   {
+    "kind": "add",
+    "capability_id": "acx.surface_invariant_causal_reading",
+    "body_sha256": "3abcfc46feb1fd016556852559817372da1ce006e3e536a93404aafcc39dfa43",
+    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "6cca34ef89f3c2e4777df89b3f828c60abeea67dd4d547d962a0f34c89676694"
+   },
+   {
+    "kind": "promote",
+    "capability_id": "acx.surface_invariant_causal_reading",
+    "body_sha256": "4bf002d9f1c12dd2b179f4735019bc78ac4d18848bdf5cec97f8f161f595da7f",
+    "prev": "6cca34ef89f3c2e4777df89b3f828c60abeea67dd4d547d962a0f34c89676694",
+    "hash": "7f7b831d2295ea6dc7d8adbb0013ecd1804ad769d14c0b500afd783bf9635577"
+   }
+  ],
+  "head": "7f7b831d2295ea6dc7d8adbb0013ecd1804ad769d14c0b500afd783bf9635577",
+  "records": {
+   "acx.surface_invariant_causal_reading": {
+    "capability_id": "acx.surface_invariant_causal_reading",
+    "description": "Recover canonical causal-probability structure from meaning-preserving surface paraphrases before symbolic reasoning.",
+    "operational_definition": "Map two synonym families and percent words to canonical form; reorder probability facts by condition signature; leave the E161 causal solver unchanged.",
+    "inputs": [
+     "background DAG text",
+     "given_info probability facts",
+     "question"
+    ],
+    "outputs": [
+     "canonical given_info",
+     "canonical question",
+     "answer yes/no"
+    ],
+    "preconditions": [
+     "facts state probabilities as percentages",
+     "zero to three conditions per fact",
+     "the underlying solver handles the query type"
+    ],
+    "dependencies": [
+     "cain.cain2027.e161.causal_dag_v3.solve_cladder_dag_v3"
+    ],
+    "tested_domains": [
+     "CLADDER v1",
+     "two held-out synonym families",
+     "shuffled facts",
+     "percent words"
+    ],
+    "limitations": [
+     "does not improve causal reasoning itself",
+     "nine-fact multi-mediator questions are left untouched",
+     "surface map is finite and hand-specified",
+     "no external reviewer"
+    ],
+    "confidence": 0.82,
+    "benchmark_results": {
+     "hypotheses": {
+      "H1_base_surface_fragility": {
+       "claim": "the unchanged solver loses at least 10 points on combo_a vs original",
+       "primary": {
+        "original": 0.897059,
+        "combo_a": 0.587745,
+        "drop_points": 30.93
+       },
+       "replication": {
+        "original": 0.891489,
+        "combo_a": 0.587234
+       },
+       "verdict": "SUPPORTED"
+      },
+      "H2_reorder_gain": {
+       "claim": "REORDER improves combo_a by at least 15 points over BASE on both salts",
+       "primary": {
+        "base": 0.587745,
+        "reorder": 0.598529,
+        "gain": 0.010784
+       },
+       "replication": {
+        "base": 0.587234,
+        "reorder": 0.598582
+       },
+       "verdict": "NOT_SUPPORTED"
+      },
+      "H3_full_recovery": {
+       "claim": "FULL recovers at least 90% of the BASE original accuracy on combo_a and unseen_b",
+       "primary": {
+        "base_original": 0.897059,
+        "full_combo": 0.879412,
+        "full_unseen": 0.882353,
+        "ratio_combo": 0.9803
+       },
+       "replication": {
+        "base_original": 0.891489,
+        "full_combo": 0.875532,
+        "full_unseen": 0.870922
+       },
+       "verdict": "SUPPORTED"
+      },
+      "H4_retention": {
+       "claim": "FULL original accuracy is within 2 points of BASE original on both salts",
+       "primary": {
+        "base": 0.897059,
+        "full": 0.897059,
+        "delta": 0.0
+       },
+       "replication": {
+        "base": 0.891489,
+        "full": 0.884397
+       },
+       "verdict": "SUPPORTED"
+      },
+      "H5_composition": {
+       "claim": "FULL beats the best single operator on combo_a by at least 3 points",
+       "primary": {
+        "full": 0.879412,
+        "best_single": 0.660294,
+        "gain": 0.219118
+       },
+       "replication": {
+        "full": 0.875532,
+        "best_single": 0.658156
+       },
+       "verdict": "SUPPORTED"
+      },
+      "H6_unseen_transfer": {
+       "claim": "FULL on unseen_b is within 5 points of FULL on combo_a and within 10 points of BASE original",
+       "primary": {
+        "combo": 0.879412,
+        "unseen": 0.882353,
+        "drop": -0.002941
+       },
+       "replication": {
+        "combo": 0.875532,
+        "unseen": 0.870922
+       },
+       "verdict": "SUPPORTED"
+      },
+      "H7_learned_policy": {
+       "claim": "the development-selected global policy is within 2 points of FULL on unseen_b",
+       "primary": {
+        "learned": 0.882353,
+        "full": 0.882353,
+        "delta": 0.0
+       },
+       "selected_ops": [
+        "percent",
+        "reorder",
+        "synonym"
+       ],
+       "verdict": "SUPPORTED"
+      },
+      "H8_meta_policy": {
+       "claim": "the per-query-type acquisition policy (generation 2) beats the global policy (generation 1) on unseen_b by at least 1 point",
+       "primary": {
+        "global": 0.882353,
+        "meta": 0.829902,
+        "gain": -0.052451
+       },
+       "replication": {
+        "global": 0.870922,
+        "meta": 0.820567
+       },
+       "verdict": "NOT_SUPPORTED"
+      },
+      "H9_replication": {
+       "claim": "the H1-H6 directions hold on the replication salt",
+       "verdict": "PARTIAL"
+      },
+      "H10_no_answer_leak": {
+       "claim": "normalisation and policy selection receive no answer, groundtruth, estimand or reasoning field",
+       "verdict": "SUPPORTED",
+       "evidence": "rows_for() copies only background, given_info, question, query_type, rung; answer is read in _eval_policy only"
+      }
+     },
+     "rows_scored": 233280,
+     "wall_seconds": 377.374,
+     "git_head": "36eb45a17258be191bad15d52939f4c157083487",
+     "learned": {
+      "per_family": {
+       "original": 0.897059,
+       "order": 0.877451,
+       "percent": 0.897059,
+       "synonym_a": 0.897059,
+       "combo_a": 0.879412,
+       "unseen_b": 0.882353
+      },
+      "per_query_type": {
+       "ate": {
+        "original": 0.873188,
+        "order": 0.826087,
+        "percent": 0.873188,
+        "synonym_a": 0.873188,
+        "combo_a": 0.82971,
+        "unseen_b": 0.836957
+       },
+       "backadj": {
+        "original": 1.0,
+        "order": 1.0,
+        "percent": 1.0,
+        "synonym_a": 1.0,
+        "combo_a": 1.0,
+        "unseen_b": 1.0
+       },
+       "collider_bias": {
+        "original": 0.854167,
+        "order": 0.854167,
+        "percent": 0.854167,
+        "synonym_a": 0.854167,
+        "combo_a": 0.854167,
+        "unseen_b": 0.854167
+       },
+       "correlation": {
+        "original": 0.963768,
+        "order": 0.931159,
+        "percent": 0.963768,
+        "synonym_a": 0.963768,
+        "combo_a": 0.934783,
+        "unseen_b": 0.934783
+       },
+       "det-counterfactual": {
+        "original": 0.753623,
+        "order": 0.753623,
+        "percent": 0.753623,
+        "synonym_a": 0.753623,
+        "combo_a": 0.757246,
+        "unseen_b": 0.757246
+       },
+       "ett": {
+        "original": 0.793651,
+        "order": 0.869048,
+        "percent": 0.793651,
+        "synonym_a": 0.793651,
+        "combo_a": 0.84127,
+        "unseen_b": 0.861111
+       },
+       "exp_away": {
+        "original": 0.979167,
+        "order": 0.895833,
+        "percent": 0.979167,
+        "synonym_a": 0.979167,
+        "combo_a": 0.833333,
+        "unseen_b": 0.895833
+       },
+       "marginal": {
+        "original": 0.984568,
+        "order": 0.966049,
+        "percent": 0.984568,
+        "synonym_a": 0.984568,
+        "combo_a": 0.969136,
+        "unseen_b": 0.966049
+       },
+       "nde": {
+        "original": 0.95,
+        "order": 0.616667,
+        "percent": 0.95,
+        "synonym_a": 0.95,
+        "combo_a": 0.783333,
+        "unseen_b": 0.716667
+       },
+       "nie": {
+        "original": 0.814103,
+        "order": 0.769231,
+        "percent": 0.814103,
+        "synonym_a": 0.814103,
+        "combo_a": 0.769231,
+        "unseen_b": 0.775641
+       }
+      },
+      "rung": {
+       "1": {
+        "original": 0.975309,
+        "order": 0.945988,
+        "percent": 0.975309,
+        "synonym_a": 0.975309,
+        "combo_a": 0.944444,
+        "unseen_b": 0.947531
+       },
+       "2": {
+        "original": 0.935185,
+        "order": 0.915123,
+        "percent": 0.935185,
+        "synonym_a": 0.935185,
+        "combo_a": 0.916667,
+        "unseen_b": 0.919753
+       },
+       "3": {
+        "original": 0.795699,
+        "order": 0.784946,
+        "percent": 0.795699,
+        "synonym_a": 0.795699,
+        "combo_a": 0.790323,
+        "unseen_b": 0.793011
+       }
+      }
+     }
+    },
+    "transfer_results": {
+     "unseen_b": 0.882353
+    },
+    "cost": {
+     "rows_scored": 233280,
+     "wall_seconds": 377.374,
+     "model_calls": 0
+    },
+    "failure_history": [
+     "early reorderer changed original order and lost 1.15 points",
+     "generic sort hurt marginal/correlation/exp_away",
+     "nine-fact questions cannot be reordered safely"
+    ],
+    "reproducible_tests": [
+     "tests/test_acx.py"
+    ],
+    "source_lineage": {
+     "git_head": "36eb45a17258be191bad15d52939f4c157083487",
+     "files": [
+      "cain/acx/normalizer.py",
+      "cain/acx/run.py"
+     ]
+    },
+    "promotion_status": "EXPERIMENTAL",
+    "state_history": [
+     {
+      "from": "PROPOSED",
+      "to": "EXPERIMENTAL",
+      "reason": "one or more gates failed",
+      "evidence": {
+       "H2_reorder_gain": false,
+       "H3_full_recovery": true,
+       "H4_retention": true,
+       "H6_transfer": true
+      }
+     }
+    ]
+   }
+  }
+ }
+}
